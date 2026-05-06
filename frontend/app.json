@@ -14,7 +14,7 @@
       "predictiveBackGestureEnabled": false
     },
     "extra": {
-      "apiUrl": "http://localhost:5000"
+      "apiUrl": "https://wmt-tbo4.onrender.com"
     },
     "plugins": [
       "expo-secure-store"
