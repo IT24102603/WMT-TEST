@@ -15,7 +15,7 @@ import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 // ============================================================
 // CONFIGURATION
 // ============================================================
-const API_BASE = "https://wmt-tbo4.onrender.com"; 
+const API_BASE = "https://wmt-1-3r06.onrender.com"; 
 
 const api = axios.create({ baseURL: API_BASE });
 
